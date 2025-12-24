@@ -1,0 +1,14 @@
+{
+  "name": "article-updater-script",
+  "version": "1.0.0",
+  "description": "Script to fetch, search, scrape and update articles using LLM",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.3.1"
+  }
+}
